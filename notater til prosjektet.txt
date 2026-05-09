@@ -1,0 +1,7 @@
+seksjonene/ kollonene må jo kunne justers slik at en overskrift ikke tar halve siden.
+
+side bar må skjulles om man skal laste opp siden etterhvert
+
+ai som kan bygge siden malen? 
+
+tilgang til koden for de mer tekniske fra selve siden.
